@@ -1,26 +1,116 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>ContactUs - InstantCravings</title>
-</head>
-<body>
+  </head>
+  <body>
     <h2>Contact Us</h2>
     <p>
-        <a href="./index.html">Home</a>
-        |
-        <a href="./About.html">About</a>
-        |
-        <a href="./Menu.html">Menu</a>
-        |
-        <a href="./Contact.html">ContactUs</a>
+      <a href="./index.html">Home</a>
+      |
+      <a href="./About.html">About</a>
+      |
+      <a href="./Menu.html">Menu</a>
+      |
+      <a href="./Contact.html">ContactUs</a>
     </p>
 
-    <h3>Visit Our Website</h3>
-    <p>
-        <a href="https://www.google.com">Visit Google</a>
-    </p>
+    <hr />
+    <h2>Customer Registration and Order Form</h2>
+    <form action="./index.html" method="get">
+      <h3>Customer Information</h3>
 
-</body>
+      <label for="fullname">Full Name</label><br />
+      <input
+        type="text"
+        name="fullname"
+        id="fullname"
+        required
+        placeholder="Enter Full Name"
+      /><br /><br />
+
+      <label for="email">Email</label><br />
+      <input
+        type="email"
+        name="email"
+        id="email"
+        placeholder="support@gmail.com"
+      /><br /><br />
+
+      <label for="password">Password</label><br />
+      <input
+        type="password"
+        name="password"
+        id="password"
+        placeholder="Enter Password"
+      /><br /><br />
+
+      <label for="phone">Phone No.</label><br />
+      <input
+        type="tel"
+        name="phone"
+        id="phone"
+        placeholder="Enter Phone Number"
+      /><br /><br />
+
+      <h3>Order Information</h3>
+      <label for="quantity">Quantity</label><br />
+      <input
+        type="number"
+        id="quantity"
+        placeholder="Enter Quantity"
+      /><br /><br />
+
+      <label for="deliveryDate">Preferred Delivery Date</label><br />
+      <input type="date" id="deliveryDate" /><br /><br />
+
+      <label for="food">Select Food Item</label><br />
+      <select name="food" id="food">
+        <option disabled selected>Select</option>
+        <option>Chicken Tikka</option>
+        <option>Nonveg Burger</option>
+        <option>Paneer Masala</option>
+        <option>Chicken Biryani</option>
+        <option>Chicken Chilli</option></select
+      ><br /><br />
+
+      <h3>Payment Method</h3>
+
+      <input type="radio" name="payment" id="cash" />
+      <label for="cash">CASH</label><br />
+
+      <input type="radio" name="payment" id="UPI" />
+      <label for="UPI">UPI</label><br />
+
+      <input type="radio" name="payment" id="card" />
+      <label for="card">CARD</label><br /><br />
+
+      <h3>Extras</h3>
+
+      <input type="checkbox" name="extras" id="cheese" />
+      <label for="cheese">Extra Cheese</label><br />
+
+      <input type="checkbox" name="extras" id="drink" />
+      <label for="drink">Cold Dring</label><br />
+
+      <input type="checkbox" name="extras" id="dessert" />
+      <label for="dessert">Dessert</label><br /><br />
+
+      <h3>Delivery Instructions</h3>
+
+      <label for="address">Delivery Address</label><br />
+      <textarea
+        name="address"
+        id="address"
+        cols="45"
+        rows="5"
+        placeholder="Enter Address Here..."
+      ></textarea><br /><br />
+
+      <button type="submit">Place Order</button>
+      <button type="reset">Clear Form</button>
+    </form>
+  </body>
 </html>
